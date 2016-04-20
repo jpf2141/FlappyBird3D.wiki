@@ -2,10 +2,10 @@
 Welcome to the FlappyBird3D wiki!
 
 ## Team
-Christopher Chang 
-Josh Fram 
-Kyle Jackson 
-Cassie Wes
+#Christopher Chang 
+#Josh Fram 
+#Kyle Jackson 
+#Cassie Wes
 
 ## Development Environment 
 
