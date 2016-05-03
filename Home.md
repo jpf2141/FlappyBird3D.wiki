@@ -1,6 +1,9 @@
 # CS 4172 Final Project 
 Welcome to the FlappyBird3D wiki!
 
+## Project Title: FlappyBird3D
+Submitted: May 3, 2016 
+
 ## Team
 Christopher Chang 
 
@@ -18,14 +21,17 @@ Google Cardboard
 
 Vuforia 5.5
 
-## Directory Overview 
+## Mobile platforms, OS Versions, and Device Names 
 
 ## Asset Sources 
+
+## Project Directory Overview
 
 ## Usage Instructions 
 
 ## Video Link 
 
 ## Written Description
+
 
  
