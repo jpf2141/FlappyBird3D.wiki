@@ -16,6 +16,8 @@ Unity 5.3.2
 
 Google Cardboard
 
+Vuforia 5.5
+
 ## Directory Overview 
 
 ## Asset Sources 
