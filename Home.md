@@ -21,11 +21,11 @@ Google Cardboard
 
 Vuforia 5.5
 
+## Project Directory Overview
+
 ## Mobile platforms, OS Versions, and Device Names 
 
 ## Asset Sources 
-
-## Project Directory Overview
 
 ## Usage Instructions 
 
